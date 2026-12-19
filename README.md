@@ -36,6 +36,7 @@
 | [0049-group-anagrams](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0424-longest-repeating-character-replacement) |
+| [0449-serialize-and-deserialize-bst](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0449-serialize-and-deserialize-bst) |
 | [0567-permutation-in-string](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0567-permutation-in-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Trie
@@ -138,6 +139,7 @@
 | [0146-lru-cache](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0173-binary-search-tree-iterator) |
+| [0449-serialize-and-deserialize-bst](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0449-serialize-and-deserialize-bst) |
 ## Math
 |  |
 | ------- |
@@ -213,6 +215,7 @@
 | [0226-invert-binary-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0449-serialize-and-deserialize-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0572-subtree-of-another-tree) |
@@ -226,6 +229,7 @@
 | [0173-binary-search-tree-iterator](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0449-serialize-and-deserialize-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -247,6 +251,7 @@
 | [0226-invert-binary-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0449-serialize-and-deserialize-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0572-subtree-of-another-tree) |
@@ -267,6 +272,7 @@
 | [0226-invert-binary-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0449-serialize-and-deserialize-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0572-subtree-of-another-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -278,6 +284,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0226-invert-binary-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/0449-serialize-and-deserialize-bst) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/priyaanshuu21/LeetCode-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Iterator
 |  |
